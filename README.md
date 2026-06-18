@@ -27,12 +27,12 @@ neural_network_optimisation_and_planning/
 ├── requirements.txt
 ├── .gitignore
 │
-├── src/
+├── notebooks/
 │   ├── neural_architecture_search.py
 │   ├── evaluate_best_network.py
 │   └── fashion_mnist_cnn.py
 │
-└── docs/
+└── report/
     └── project_report.md
 ```
 
