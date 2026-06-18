@@ -74,7 +74,7 @@ pip install -r requirements.txt
 This script expects the PCVC `.mat` dataset files to be available inside a folder named `ECS759P_CW2/` in the repository root.
 
 ```bash
-python src/neural_architecture_search.py
+python notebooks/neural_architecture_search.py
 ```
 
 The script trains multiple candidate neural network architectures and saves the best model weights as `best_net.pth`.
@@ -84,13 +84,13 @@ The script trains multiple candidate neural network architectures and saves the 
 Run this after generating `best_net.pth`:
 
 ```bash
-python src/evaluate_best_network.py
+python notebooks/evaluate_best_network.py
 ```
 
 ### Fashion-MNIST CNN
 
 ```bash
-python src/fashion_mnist_cnn.py
+python notebooks/fashion_mnist_cnn.py
 ```
 
 The CNN script downloads Fashion-MNIST automatically through torchvision. It is written to use CUDA, so a compatible GPU environment is recommended.
