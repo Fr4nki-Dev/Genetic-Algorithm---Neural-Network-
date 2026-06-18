@@ -1,0 +1,7 @@
+numpy
+scipy
+scikit-learn
+librosa
+torch
+torchvision
+matplotlib
